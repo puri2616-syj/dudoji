@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "두더지 잡기 정원 아케이드",
+  "description": "단일 index.html로 즐기는 30초 두더지 잡기 아케이드 게임 (최고점수 및 Top 3 랭킹 브라우저 저장)",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
